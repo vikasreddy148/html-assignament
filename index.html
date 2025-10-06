@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume Landing Page</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <div class="logo">
+        <img src="assets/logo.png" alt="Company Logo" />
+        <div class="logo-text">
+          <span class="company-name">COMPANY</span>
+          <span class="tagline">business tagline</span>
+        </div>
+      </div>
+      <nav class="nav-links" id="navLinks">
+        <!-- Desktop Navigation -->
+        <div class="desktop-nav">
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Our Services</a></li>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+          <a href="#" class="btn-quote">Get A Quote</a>
+        </div>
+        
+        <!-- Mobile Navigation -->
+        <div class="mobile-nav">
+          <div class="mobile-menu-header">
+            <div class="mobile-logo">
+              <img src="assets/logo.png" alt="Company Logo" />
+              <div class="logo-text">
+                <span class="company-name">COMPANY</span>
+                <span class="tagline">business tagline</span>
+              </div>
+            </div>
+            <button class="close-menu" id="closeMenu">✕</button>
+          </div>
+          <ul>
+            <li><a href="#" class="nav-link active">
+              <span class="nav-icon">🏠</span>
+              <span class="nav-text">Home</span>
+            </a></li>
+            <li><a href="#" class="nav-link">
+              <span class="nav-icon">ℹ️</span>
+              <span class="nav-text">About Us</span>
+            </a></li>
+            <li><a href="#" class="nav-link">
+              <span class="nav-icon">⚙️</span>
+              <span class="nav-text">Our Services</span>
+            </a></li>
+            <li><a href="#" class="nav-link">
+              <span class="nav-icon">🏷️</span>
+              <span class="nav-text">Pricing</span>
+            </a></li>
+            <li><a href="#" class="nav-link">
+              <span class="nav-icon">❓</span>
+              <span class="nav-text">FAQ</span>
+            </a></li>
+          </ul>
+          <a href="#" class="btn-contact-mobile">CONTACT US</a>
+        </div>
+      </nav>
+      <!-- Mobile Menu Toggle -->
+      <div class="menu-toggle" id="menuToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-background-shape"></div>
+    <div class="container hero-container">
+      <div class="hero-text">
+        <h1>
+          <span class="hero-line-1">Your Resume</span>
+          <span class="hero-line-2 highlight">Deserves A Yes</span>
+          <span class="hero-line-3">Let's Make It Happen</span>
+        </h1>
+        <p>If Your Resume Isn't Getting Responses, It's Time For An Upgrade. Get An ATS-Optimized Resume Crafted By HR Experts To Help You Land More Interviews. Our Resumes Are Designed To Get Your Foot In The Door And Place Your Name At The Top Of The Shortlist.</p>
+        <div class="hero-buttons">
+          <a href="#" class="btn-primary">RESUME PAKAGES</a>
+          <a href="#" class="btn-secondary">CONTACT US</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="assets/girl.png" alt="Student" />
+        <div class="rating-badge">
+          <div class="rating-number">4.9</div>
+          <div class="rating-stars">★★★★★</div>
+          <div class="rating-text">Instructor Rating</div>
+        </div>
+        <div class="resume-badge">
+          <div class="badge-icon">🎓</div>
+          <div class="badge-content">
+            <div class="badge-number">260+</div>
+            <div class="badge-text">Online Resume Created</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What You Get Section -->
+  <section class="features">
+    <div class="container">
+      <div class="section-badge">What You Get</div>
+      <h2>You're Not Just <span class="highlight">Another Applicant</span> And Your Resume Shouldn't Look Like One</h2>
+      <div class="features-grid">
+        <div class="feature-card">
+          <img src="assets/icon1.png" alt="Resume Format">
+          <h3>A Resume Format That Gets You Interviews</h3>
+          <p>Get a professionally written, keyword-optimized resume that lands in recruiter inboxes.</p>
+        </div>
+        <div class="feature-card">
+          <img src="assets/icon2.png" alt="Cover Letter">
+          <h3>A Cover Letter Style That Stands Out Strong</h3>
+          <p>Stand out with a cover letter that speaks directly to the role and reflects your strengths.</p>
+        </div>
+        <div class="feature-card">
+          <img src="assets/icon3.png" alt="LinkedIn Profile">
+          <h3>A LinkedIn Profile That Works For You</h3>
+          <p>Attract the right eyes, start conversations, and show up in recruiter searches.</p>
+        </div>
+        <div class="feature-card">
+          <img src="assets/icon4.png" alt="Interview Strategy">
+          <h3>An Interview Strategy That Builds Confidence</h3>
+          <p>Interview preperation with real HR professionals so you speak clearly confidently.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Script for mobile menu -->
+  <script>
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+    const closeMenu = document.getElementById("closeMenu");
+
+    menuToggle.addEventListener("click", () => {
+      navLinks.classList.add("active");
+      menuToggle.classList.add("active");
+      document.body.style.overflow = 'hidden'; // Prevent background scrolling
+    });
+
+    closeMenu.addEventListener("click", () => {
+      navLinks.classList.remove("active");
+      menuToggle.classList.remove("active");
+      document.body.style.overflow = 'auto'; // Restore scrolling
+    });
+
+    // Close menu when clicking on a link
+    const navLinksList = document.querySelectorAll('.mobile-nav ul li a');
+    navLinksList.forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove("active");
+        menuToggle.classList.remove("active");
+        document.body.style.overflow = 'auto';
+      });
+    });
+
+    // Close menu when clicking outside
+    document.addEventListener('click', (e) => {
+      if (!menuToggle.contains(e.target) && !navLinks.contains(e.target)) {
+        navLinks.classList.remove("active");
+        menuToggle.classList.remove("active");
+        document.body.style.overflow = 'auto';
+      }
+    });
+
+    // Close menu on escape key
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        navLinks.classList.remove("active");
+        menuToggle.classList.remove("active");
+        document.body.style.overflow = 'auto';
+      }
+    });
+  </script>
+</body>
+</html>
